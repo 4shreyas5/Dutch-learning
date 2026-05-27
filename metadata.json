@@ -1,0 +1,6 @@
+{
+  "name": "LearnNL",
+  "description": "Duolingo-inspired premium Dutch language learning platform with a high-end luxury dark editorial theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

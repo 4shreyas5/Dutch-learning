@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+
+  --color-bg-primary: #0A1628;
+  --color-bg-card: #111C2E;
+  --color-bg-elevated: #1A2840;
+  --color-accent-orange: #E8521A;
+  --color-accent-gold: #D4A840;
+  --color-accent-green: #4CAF82;
+  --color-accent-red: #E85050;
+  --color-accent-blue: #5B9BD5;
+  --color-text-primary: #FAF8F2;
+  --color-text-secondary: #8A8A9A;
+  --color-border-subtle: #1E2D45;
+
+  --animate-shake: shake 0.5s ease-in-out;
+  --animate-bounce-small: bounce-small 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  --animate-pulse-glow: pulse-glow 2s infinite ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+@keyframes bounce-small {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-8px) scale(1.02); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 5px rgba(232, 82, 26, 0.2), 0 0 10px rgba(232, 82, 26, 0.1); }
+  50% { box-shadow: 0 0 20px rgba(232, 82, 26, 0.6), 0 0 30px rgba(232, 82, 26, 0.3); }
+}
+
+/* Base custom styles to ensure premium editorial feel */
+body {
+  background-color: #0A1628;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  color: #FAF8F2;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, .serif-font {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A1628;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E2D45;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E8521A;
+}
+
+/* Card flip classes for Spaced Repetition Flashcards */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.node-line {
+  background: repeating-linear-gradient(to bottom, transparent, transparent 10px, #1E2D45 10px, #1E2D45 20px);
+}
+
+.gloss-effect {
+  background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, transparent 100%);
+}
